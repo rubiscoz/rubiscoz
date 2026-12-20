@@ -25,25 +25,22 @@ I designed this short fragment using the [standard genetic code](https://www.ncb
 
 </details>
 
-## What I study
+## About me
 
-**Why do some gastric tumors respond differently to low oxygen than others?** I use RNA sequencing and gene co-expression networks to study how hypoxia relates to ferroptosis, a form of cell death driven by iron-dependent lipid damage.
+I am a PhD student in Genetics and Molecular Biology at the Federal University of Pará (UFPA), Brazil. I hold a Master's degree in Oncology and Medical Sciences and a Bachelor's degree in Biotechnology.
 
-I’m a PhD student in Genetics and Molecular Biology at the Federal University of Pará (UFPA) in Belém, Brazil. I hold an MSc in Oncology and Medical Sciences and a degree in Biotechnology.
+My research focuses on cancer genomics and transcriptomics, with an emphasis on the computational analysis of next-generation sequencing (NGS) data. I work with somatic variant analysis, mutational signatures, differential gene expression, and gene set enrichment analysis (GSEA).
 
-## Open teaching
+I am particularly interested in integrating genomic and transcriptomic data to investigate tumor heterogeneity and the molecular mechanisms underlying cancer development and progression.
 
-### [Somatic variant analysis in R with maftools](https://rubiscoz.github.io/analise-variantes-maftools/)
+## Research interests
 
-How can 197 tumors account for 211 variant observations in *TP53*? In this beginner-friendly lesson in Portuguese, I use 431 gastric cancer samples from TCGA-STAD to explain how to count mutations, read an oncoplot and interpret variant allele frequencies.
-
-[View the slides](https://rubiscoz.github.io/analise-variantes-maftools/) · [Read the R script](https://github.com/rubiscoz/analise-variantes-maftools/blob/main/scripts/analise_stad.R) · [Explore the Quarto project](https://github.com/rubiscoz/analise-variantes-maftools)
-
-## Tools I use
-
-| Research task | Tools |
-| --- | --- |
-| RNA-seq and co-expression analysis | Salmon, DESeq2, WGCNA |
-| Somatic variant analysis | GATK, VEP, maftools |
+- Somatic variant analysis and functional annotation
+- Mutational signatures and mutational processes
+- Cancer genomics and transcriptomics
+- Differential gene expression analysis
+- Gene set enrichment analysis (GSEA)
+- Gene co-expression networks
+- Multi-omics data integration
 | Reproducible workflows | Nextflow, Docker, Apptainer |
 | Analysis and teaching | R, Python, Bash, Quarto |

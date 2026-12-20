@@ -42,5 +42,3 @@ I am particularly interested in integrating genomic and transcriptomic data to i
 - Gene set enrichment analysis (GSEA)
 - Gene co-expression networks
 - Multi-omics data integration
-| Reproducible workflows | Nextflow, Docker, Apptainer |
-| Analysis and teaching | R, Python, Bash, Quarto |

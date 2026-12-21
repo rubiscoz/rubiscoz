@@ -1,4 +1,4 @@
-[Rubem Silva](silva.svg?v=3)
+![Rubem Silva](silva.svg?v=3)
 
 <details>
 <summary><strong>Can you find my last name in the DNA above?</strong></summary>

@@ -1,4 +1,4 @@
-![Rubem Ferreira da Silva — Cancer genomics and transcriptomics. Coding DNA fragment, 5′ TCC ATC CTG GTG GCT 3′.](silva.svg)
+[Rubem Silva](silva.svg?v=3)
 
 <details>
 <summary><strong>Can you find my last name in the DNA above?</strong></summary>
